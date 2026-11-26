@@ -15,6 +15,7 @@ const socials: { [key: string]: string } = {
   googleresume: "/googleresume.pdf",
   zoomresume: "/zoomresume.pdf",
   noexpresume: "/noexpresume.pdf",
+  kresume: "/kmrankittresume.pdf",
   gsoc:"https://kmr-ankitt.github.io/gsoc/"
 };
 
